@@ -133,6 +133,54 @@
             <glowRadius>7</glowRadius>
           </value>
         </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelConsumptionRate</xpath>
+          <value>
+            <fuelConsumptionRate>10</fuelConsumptionRate>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelCapacity</xpath>
+          <value>
+            <fuelCapacity>40</fuelCapacity>
+          </value>
+        </li> 
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFE_IndustrialChemfuelPoweredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelConsumptionRate</xpath>
+          <value>
+            <fuelConsumptionRate>25</fuelConsumptionRate>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFE_IndustrialChemfuelPoweredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelCapacity</xpath>
+          <value>
+            <fuelCapacity>100</fuelCapacity>
+          </value>
+        </li> 
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFE_PortableWoodFiredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelConsumptionRate</xpath>
+          <value>
+            <fuelConsumptionRate>35</fuelConsumptionRate>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFE_PortableWoodFiredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelCapacity</xpath>
+          <value>
+            <fuelCapacity>60</fuelCapacity>
+          </value>
+        </li>   
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFE_IndustrialWoodFiredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelConsumptionRate</xpath>
+          <value>
+            <fuelConsumptionRate>85</fuelConsumptionRate>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFE_IndustrialWoodFiredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelCapacity</xpath>
+          <value>
+            <fuelCapacity>170</fuelCapacity>
+          </value>
+        </li>   
 			</operations>
 	</Operation>
 </Patch>

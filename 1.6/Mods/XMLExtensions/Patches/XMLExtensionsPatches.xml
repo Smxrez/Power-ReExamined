@@ -1,0 +1,59 @@
+<Patch>
+<Operation Class="XmlExtensions.OptionalPatch">
+    <modId>Smxrez.PowerReexamined</modId>
+    <key>toggle</key>
+    <!-- By default, apply the patch -->
+    <defaultValue>true</defaultValue>
+    <caseTrue>
+        <Operation Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFE_SmallVanometricPowerCell"]/costList</xpath>
+          <value>
+		<costList>
+			<Plasteel>35</Plasteel>
+			<ComponentSpacer>1</ComponentSpacer>
+      <RE_UnstablePowerCellItem>1</RE_UnstablePowerCellItem>
+		</costList>
+          </value>
+        </Operation>
+        <Operation Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="UnstablePowerCell"]/costList</xpath>
+          <value>
+		<costList>
+      <RE_UnstablePowerCellItem>1</RE_UnstablePowerCellItem>
+		</costList> 
+          </value>
+        </Operation> 
+        <Operation Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="UnstablePowerCell"]</xpath>
+          <value>
+            <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+          </value>
+        </Operation> 
+        <Operation Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="UnstablePowerCell"]</xpath>
+          <value>
+            <resourcesFractionWhenDeconstructed>0.20</resourcesFractionWhenDeconstructed>
+          </value>
+        </Operation> 
+        <Operation Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VFE_SmallVanometricPowerCell"]</xpath>
+          <value>
+		<researchPrerequisites>
+			<li>VFE_AdvancedPowerSources</li>
+		</researchPrerequisites>
+          </value>
+        </Operation>     
+        <Operation Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VFE_SmallVanometricPowerCell"]</xpath>
+          <value>
+		<designationCategory>Power</designationCategory>
+          </value>
+        </Operation>
+    </caseTrue>
+    <caseFalse>
+        <Operation Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="RE_UnstablePowerCellItem"]</xpath>
+        </Operation>
+    </caseFalse>
+</Operation>
+</Patch>

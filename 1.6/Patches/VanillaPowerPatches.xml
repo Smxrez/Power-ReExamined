@@ -14,6 +14,30 @@
             <basePowerConsumption>-5000</basePowerConsumption>
           </value>
         </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="WoodFiredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelConsumptionRate</xpath>
+          <value>
+            <fuelConsumptionRate>50</fuelConsumptionRate>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="WoodFiredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelCapacity</xpath>
+          <value>
+            <fuelCapacity>100</fuelCapacity>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ChemfuelPoweredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelConsumptionRate</xpath>
+          <value>
+            <fuelConsumptionRate>15</fuelConsumptionRate>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="ChemfuelPoweredGenerator"]/comps/li[@Class="CompProperties_Refuelable"]/fuelCapacity</xpath>
+          <value>
+            <fuelCapacity>60</fuelCapacity>
+          </value>
+        </li>
 			</operations>
 	</Operation>
 </Patch>				

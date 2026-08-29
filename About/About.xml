@@ -8,5 +8,6 @@
 	<description>Rebalance power</description>
 	<loadAfter>
 		<li>vanillaexpanded.vfepower</li>
+		<li>imranfish.xmlextensions</li>
 	</loadAfter>
 </ModMetaData>

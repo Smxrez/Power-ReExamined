@@ -7,7 +7,7 @@
     <description>Stores a small amount of electricity for later use. Due to technological advancements, this battery unit is significantly more efficient. Charged advanced batteries are waterproof and don't explode when exposed to rain.</description>
     <thingClass>VanillaPowerExpanded.Building_SmallBattery</thingClass>
     <graphicData>
-      <texPath>SmallAdvancedBattery</texPath>
+      <texPath>RE_SmallAdvancedBattery</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(1.33,1.33)</drawSize>
       <damageData>
