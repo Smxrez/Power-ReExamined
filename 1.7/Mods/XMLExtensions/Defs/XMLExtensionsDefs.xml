@@ -1,0 +1,13 @@
+<Defs>
+<XmlExtensions.SettingsMenuDef>
+    <modId>Smxrez.PowerReexamined</modId>
+    <label>Power: Re-Examined</label>
+    <settings>
+        <li Class="XmlExtensions.Setting.Checkbox">
+            <key>toggle</key>
+            <label>Allow crafting unstable cells into vanometric cells? (RESTART REQIURED TO TAKE EFFECT)</label>
+            <defaultValue>true</defaultValue>
+        </li>
+    </settings>
+</XmlExtensions.SettingsMenuDef>
+</Defs>
